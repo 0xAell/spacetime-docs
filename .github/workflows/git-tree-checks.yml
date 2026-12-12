@@ -5,7 +5,7 @@ on:
     types: [opened, edited, reopened, synchronize]
     branches:
       - release
-permissions: read-all
+permissions: {}
 
 jobs:
   check_base_ref:
